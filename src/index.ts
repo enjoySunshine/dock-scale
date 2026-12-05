@@ -22,6 +22,8 @@ export * from "./dynamics/Joint";
 export * from "./dynamics/World";
 export * from "./dynamics/Solver";
 
+export * from "./weighbridge/index";
+
 export * from "./collision/shape/CircleShape";
 export * from "./collision/shape/EdgeShape";
 export * from "./collision/shape/PolygonShape";
